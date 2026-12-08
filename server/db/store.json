@@ -1,0 +1,1049 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex Morgan",
+      "email": "alex@example.com",
+      "currency": "USD"
+    },
+    {
+      "id": 2,
+      "name": "Sarah Chen",
+      "email": "sarah@example.com",
+      "currency": "EUR"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "Housing & Rent",
+      "type": "expense",
+      "icon": "Home",
+      "color": "#6366F1",
+      "budget_limit": 1800
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "name": "Groceries & Food",
+      "type": "expense",
+      "icon": "ShoppingCart",
+      "color": "#10B981",
+      "budget_limit": 600
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "name": "Dining Out",
+      "type": "expense",
+      "icon": "Utensils",
+      "color": "#F59E0B",
+      "budget_limit": 350
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "name": "Transportation",
+      "type": "expense",
+      "icon": "Car",
+      "color": "#3B82F6",
+      "budget_limit": 250
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "name": "Utilities & Bills",
+      "type": "expense",
+      "icon": "Zap",
+      "color": "#EC4899",
+      "budget_limit": 300
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "name": "Entertainment",
+      "type": "expense",
+      "icon": "Film",
+      "color": "#8B5CF6",
+      "budget_limit": 200
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "name": "Shopping",
+      "type": "expense",
+      "icon": "ShoppingBag",
+      "color": "#14B8A6",
+      "budget_limit": 400
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "name": "Healthcare",
+      "type": "expense",
+      "icon": "Activity",
+      "color": "#EF4444",
+      "budget_limit": 150
+    },
+    {
+      "id": 9,
+      "user_id": 1,
+      "name": "Salary",
+      "type": "income",
+      "icon": "Briefcase",
+      "color": "#22C55E",
+      "budget_limit": 0
+    },
+    {
+      "id": 10,
+      "user_id": 1,
+      "name": "Freelance",
+      "type": "income",
+      "icon": "Laptop",
+      "color": "#06B6D4",
+      "budget_limit": 0
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "name": "Investments",
+      "type": "income",
+      "icon": "TrendingUp",
+      "color": "#A855F7",
+      "budget_limit": 0
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "category_id": 9,
+      "amount": 4500,
+      "type": "income",
+      "date": "2026-04-01",
+      "description": "Monthly Primary Salary Direct Deposit",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "category_id": 1,
+      "amount": 1550,
+      "type": "expense",
+      "date": "2026-04-02",
+      "description": "Apartment Monthly Rent Payment",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "category_id": 5,
+      "amount": 235.5,
+      "type": "expense",
+      "date": "2026-04-05",
+      "description": "Electric, Water & Internet Bill",
+      "payment_method": "Direct Debit"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 118.47,
+      "type": "expense",
+      "date": "2026-04-04",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 110.26,
+      "type": "expense",
+      "date": "2026-04-11",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 146.21,
+      "type": "expense",
+      "date": "2026-04-18",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 144.02,
+      "type": "expense",
+      "date": "2026-04-25",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 75.88,
+      "type": "expense",
+      "date": "2026-04-06",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 9,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 72.18,
+      "type": "expense",
+      "date": "2026-04-12",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 10,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 81.65,
+      "type": "expense",
+      "date": "2026-04-19",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 75.54,
+      "type": "expense",
+      "date": "2026-04-24",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 12,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 58.89,
+      "type": "expense",
+      "date": "2026-04-08",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 13,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 51.15,
+      "type": "expense",
+      "date": "2026-04-22",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 14,
+      "user_id": 1,
+      "category_id": 6,
+      "amount": 45,
+      "type": "expense",
+      "date": "2026-04-10",
+      "description": "Streaming Services (Netflix & Spotify)",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 15,
+      "user_id": 1,
+      "category_id": 7,
+      "amount": 131.51,
+      "type": "expense",
+      "date": "2026-04-16",
+      "description": "Apparel & Electronics Purchase",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 16,
+      "user_id": 1,
+      "category_id": 9,
+      "amount": 4500,
+      "type": "income",
+      "date": "2026-05-01",
+      "description": "Monthly Primary Salary Direct Deposit",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 17,
+      "user_id": 1,
+      "category_id": 10,
+      "amount": 850,
+      "type": "income",
+      "date": "2026-05-15",
+      "description": "UI/UX Design Consulting Project",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 18,
+      "user_id": 1,
+      "category_id": 1,
+      "amount": 1550,
+      "type": "expense",
+      "date": "2026-05-02",
+      "description": "Apartment Monthly Rent Payment",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 19,
+      "user_id": 1,
+      "category_id": 5,
+      "amount": 225.5,
+      "type": "expense",
+      "date": "2026-05-05",
+      "description": "Electric, Water & Internet Bill",
+      "payment_method": "Direct Debit"
+    },
+    {
+      "id": 20,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 130.59,
+      "type": "expense",
+      "date": "2026-05-04",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 21,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 128.95,
+      "type": "expense",
+      "date": "2026-05-11",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 22,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 128.51,
+      "type": "expense",
+      "date": "2026-05-18",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 23,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 150.93,
+      "type": "expense",
+      "date": "2026-05-25",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 24,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 60.87,
+      "type": "expense",
+      "date": "2026-05-06",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 25,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 39.47,
+      "type": "expense",
+      "date": "2026-05-12",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 26,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 57.58,
+      "type": "expense",
+      "date": "2026-05-19",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 27,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 79.34,
+      "type": "expense",
+      "date": "2026-05-24",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 28,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 57.15,
+      "type": "expense",
+      "date": "2026-05-08",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 29,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 65.23,
+      "type": "expense",
+      "date": "2026-05-22",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 30,
+      "user_id": 1,
+      "category_id": 6,
+      "amount": 45,
+      "type": "expense",
+      "date": "2026-05-10",
+      "description": "Streaming Services (Netflix & Spotify)",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 31,
+      "user_id": 1,
+      "category_id": 7,
+      "amount": 89.46,
+      "type": "expense",
+      "date": "2026-05-16",
+      "description": "Apparel & Electronics Purchase",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 32,
+      "user_id": 1,
+      "category_id": 9,
+      "amount": 4500,
+      "type": "income",
+      "date": "2026-06-01",
+      "description": "Monthly Primary Salary Direct Deposit",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 33,
+      "user_id": 1,
+      "category_id": 1,
+      "amount": 1550,
+      "type": "expense",
+      "date": "2026-06-02",
+      "description": "Apartment Monthly Rent Payment",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 34,
+      "user_id": 1,
+      "category_id": 5,
+      "amount": 215.5,
+      "type": "expense",
+      "date": "2026-06-05",
+      "description": "Electric, Water & Internet Bill",
+      "payment_method": "Direct Debit"
+    },
+    {
+      "id": 35,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 125.25,
+      "type": "expense",
+      "date": "2026-06-04",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 36,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 125.43,
+      "type": "expense",
+      "date": "2026-06-11",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 37,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 120.46,
+      "type": "expense",
+      "date": "2026-06-18",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 38,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 138.4,
+      "type": "expense",
+      "date": "2026-06-25",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 39,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 66.94,
+      "type": "expense",
+      "date": "2026-06-06",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 40,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 57.75,
+      "type": "expense",
+      "date": "2026-06-12",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 41,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 75.11,
+      "type": "expense",
+      "date": "2026-06-19",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 42,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 71.74,
+      "type": "expense",
+      "date": "2026-06-24",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 43,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 66.55,
+      "type": "expense",
+      "date": "2026-06-08",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 44,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 50.41,
+      "type": "expense",
+      "date": "2026-06-22",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 45,
+      "user_id": 1,
+      "category_id": 6,
+      "amount": 45,
+      "type": "expense",
+      "date": "2026-06-10",
+      "description": "Streaming Services (Netflix & Spotify)",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 46,
+      "user_id": 1,
+      "category_id": 7,
+      "amount": 163.9,
+      "type": "expense",
+      "date": "2026-06-16",
+      "description": "Apparel & Electronics Purchase",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 47,
+      "user_id": 1,
+      "category_id": 9,
+      "amount": 4500,
+      "type": "income",
+      "date": "2026-07-01",
+      "description": "Monthly Primary Salary Direct Deposit",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 48,
+      "user_id": 1,
+      "category_id": 10,
+      "amount": 850,
+      "type": "income",
+      "date": "2026-07-15",
+      "description": "UI/UX Design Consulting Project",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 49,
+      "user_id": 1,
+      "category_id": 1,
+      "amount": 1550,
+      "type": "expense",
+      "date": "2026-07-02",
+      "description": "Apartment Monthly Rent Payment",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 50,
+      "user_id": 1,
+      "category_id": 5,
+      "amount": 205.5,
+      "type": "expense",
+      "date": "2026-07-05",
+      "description": "Electric, Water & Internet Bill",
+      "payment_method": "Direct Debit"
+    },
+    {
+      "id": 51,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 142.27,
+      "type": "expense",
+      "date": "2026-07-04",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 52,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 114.23,
+      "type": "expense",
+      "date": "2026-07-11",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 53,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 129.19,
+      "type": "expense",
+      "date": "2026-07-18",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 54,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 115.19,
+      "type": "expense",
+      "date": "2026-07-25",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 55,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 68.48,
+      "type": "expense",
+      "date": "2026-07-06",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 56,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 73.51,
+      "type": "expense",
+      "date": "2026-07-12",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 57,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 76.57,
+      "type": "expense",
+      "date": "2026-07-19",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 58,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 76.86,
+      "type": "expense",
+      "date": "2026-07-24",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 59,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 54.38,
+      "type": "expense",
+      "date": "2026-07-08",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 60,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 60.75,
+      "type": "expense",
+      "date": "2026-07-22",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 61,
+      "user_id": 1,
+      "category_id": 6,
+      "amount": 45,
+      "type": "expense",
+      "date": "2026-07-10",
+      "description": "Streaming Services (Netflix & Spotify)",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 62,
+      "user_id": 1,
+      "category_id": 7,
+      "amount": 166.32,
+      "type": "expense",
+      "date": "2026-07-16",
+      "description": "Apparel & Electronics Purchase",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 63,
+      "user_id": 1,
+      "category_id": 9,
+      "amount": 4500,
+      "type": "income",
+      "date": "2026-08-01",
+      "description": "Monthly Primary Salary Direct Deposit",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 64,
+      "user_id": 1,
+      "category_id": 1,
+      "amount": 1550,
+      "type": "expense",
+      "date": "2026-08-02",
+      "description": "Apartment Monthly Rent Payment",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 65,
+      "user_id": 1,
+      "category_id": 5,
+      "amount": 195.5,
+      "type": "expense",
+      "date": "2026-08-05",
+      "description": "Electric, Water & Internet Bill",
+      "payment_method": "Direct Debit"
+    },
+    {
+      "id": 66,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 126.71,
+      "type": "expense",
+      "date": "2026-08-04",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 67,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 112.3,
+      "type": "expense",
+      "date": "2026-08-11",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 68,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 124.31,
+      "type": "expense",
+      "date": "2026-08-18",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 69,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 131.12,
+      "type": "expense",
+      "date": "2026-08-25",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 70,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 50.64,
+      "type": "expense",
+      "date": "2026-08-06",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 71,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 58.86,
+      "type": "expense",
+      "date": "2026-08-12",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 72,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 64.15,
+      "type": "expense",
+      "date": "2026-08-19",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 73,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 48.7,
+      "type": "expense",
+      "date": "2026-08-24",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 74,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 67.94,
+      "type": "expense",
+      "date": "2026-08-08",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 75,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 68.87,
+      "type": "expense",
+      "date": "2026-08-22",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 76,
+      "user_id": 1,
+      "category_id": 6,
+      "amount": 45,
+      "type": "expense",
+      "date": "2026-08-10",
+      "description": "Streaming Services (Netflix & Spotify)",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 77,
+      "user_id": 1,
+      "category_id": 7,
+      "amount": 172.97,
+      "type": "expense",
+      "date": "2026-08-16",
+      "description": "Apparel & Electronics Purchase",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 78,
+      "user_id": 1,
+      "category_id": 9,
+      "amount": 4500,
+      "type": "income",
+      "date": "2026-09-01",
+      "description": "Monthly Primary Salary Direct Deposit",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 79,
+      "user_id": 1,
+      "category_id": 10,
+      "amount": 850,
+      "type": "income",
+      "date": "2026-09-15",
+      "description": "UI/UX Design Consulting Project",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 80,
+      "user_id": 1,
+      "category_id": 1,
+      "amount": 1550,
+      "type": "expense",
+      "date": "2026-09-02",
+      "description": "Apartment Monthly Rent Payment",
+      "payment_method": "Bank Transfer"
+    },
+    {
+      "id": 81,
+      "user_id": 1,
+      "category_id": 5,
+      "amount": 185.5,
+      "type": "expense",
+      "date": "2026-09-05",
+      "description": "Electric, Water & Internet Bill",
+      "payment_method": "Direct Debit"
+    },
+    {
+      "id": 82,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 126.17,
+      "type": "expense",
+      "date": "2026-09-04",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 83,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 134.55,
+      "type": "expense",
+      "date": "2026-09-11",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 84,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 139.26,
+      "type": "expense",
+      "date": "2026-09-18",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 85,
+      "user_id": 1,
+      "category_id": 2,
+      "amount": 113.61,
+      "type": "expense",
+      "date": "2026-09-25",
+      "description": "Weekly Grocery Shopping at Whole Foods",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 86,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 68.71,
+      "type": "expense",
+      "date": "2026-09-06",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 87,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 54.92,
+      "type": "expense",
+      "date": "2026-09-12",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 88,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 65.34,
+      "type": "expense",
+      "date": "2026-09-19",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 89,
+      "user_id": 1,
+      "category_id": 3,
+      "amount": 40.77,
+      "type": "expense",
+      "date": "2026-09-24",
+      "description": "Dinner & Drinks with Friends",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 90,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 52.15,
+      "type": "expense",
+      "date": "2026-09-08",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 91,
+      "user_id": 1,
+      "category_id": 4,
+      "amount": 65.15,
+      "type": "expense",
+      "date": "2026-09-22",
+      "description": "Gas Station Fuel Refill",
+      "payment_method": "Debit Card"
+    },
+    {
+      "id": 92,
+      "user_id": 1,
+      "category_id": 6,
+      "amount": 45,
+      "type": "expense",
+      "date": "2026-09-10",
+      "description": "Streaming Services (Netflix & Spotify)",
+      "payment_method": "Credit Card"
+    },
+    {
+      "id": 93,
+      "user_id": 1,
+      "category_id": 7,
+      "amount": 124.57,
+      "type": "expense",
+      "date": "2026-09-16",
+      "description": "Apparel & Electronics Purchase",
+      "payment_method": "Credit Card"
+    }
+  ]
+}
